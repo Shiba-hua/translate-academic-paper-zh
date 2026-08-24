@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文学术论文翻译"
+  short_description: "完整翻译学术论文，并保留及核验原始图表、公式、引用、表格对齐与版式"
+  default_prompt: "Use $translate-academic-paper-zh to create and verify a Chinese PDF translation that preserves the original paper structure, figures, tables, formulas, and citations."

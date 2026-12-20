@@ -138,3 +138,6 @@ LICENSE
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+Use author sources first. If unavailable, automatically rebuild and reflow from the PDF without a separate confirmation. Report the fallback and limitations upon delivery.
